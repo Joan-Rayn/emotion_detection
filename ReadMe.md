@@ -1,1 +1,1 @@
-ce fichier 
+ce projet propose un modèle d'ia de detection 
